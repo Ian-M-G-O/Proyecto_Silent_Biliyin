@@ -40,4 +40,5 @@ class SolicitudAdopcion extends Model
     {
         return $this->hasOne(Adopcion::class, 'id_solicitud', 'id_solicitud');
     }
+
 }

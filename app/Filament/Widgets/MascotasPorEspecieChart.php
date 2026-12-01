@@ -23,7 +23,7 @@ class MascotasPorEspecieChart extends ChartWidget
                 [
                     'label' => 'Mascotas',
                     'data' => $conteos->map(fn ($total) => (int) $total)->values()->all(),
-                    'backgroundColor' => ['#f6863b', '#5cacf6', '#91e949', '#b548ec'],
+                    'backgroundColor' => ['#eeba5f', '#69b3f8', '#f0a1e5'],
                 ],
             ],
             'labels' => $conteos->keys()->all(),

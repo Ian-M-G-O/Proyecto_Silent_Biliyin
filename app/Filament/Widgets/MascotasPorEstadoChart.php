@@ -25,7 +25,7 @@ class MascotasPorEstadoChart extends ChartWidget
                 [
                     'label' => 'Mascotas',
                     'data' => array_map(fn (string $estado) => (int) $conteos->get($estado, 0), $estados),
-                    'backgroundColor' => ['#22c55e', '#f59e0b', '#3b82f6', '#9ca3af'],
+                    'backgroundColor' => ['#a6ed69', '#eeba5f', '#69b3f8', '#f5f387'],
                 ],
             ],
             'labels' => $estados,
